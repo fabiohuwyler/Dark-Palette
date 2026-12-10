@@ -1,5 +1,15 @@
 msgid ""
-msgstr "Project-Id-Version: Dark Palette 1.1.0\\nReport-Msgid-Bugs-To: https://github.com/fabiohuwyler/dark-palette/issues\\nPOT-Creation-Date: 2026-07-14 00:00+0000\\nPO-Revision-Date: 2026-07-14 00:00+0000\\nLanguage: de_CH\\nMIME-Version: 1.0\\nContent-Type: text/plain; charset=UTF-8\\nContent-Transfer-Encoding: 8bit\\nX-Domain: dark-palette\\n"
+msgstr ""
+"Project-Id-Version: Dark Palette 1.2.2\n"
+"Report-Msgid-Bugs-To: https://github.com/fabiohuwyler/dark-palette/issues\n"
+"POT-Creation-Date: 2026-11-29 00:00+0000\n"
+"PO-Revision-Date: 2026-11-29 00:00+0000\n"
+"Language: de_CH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: dark-palette\n"
 
 msgid "404 pages"
 msgstr "404-Seiten"
@@ -37,6 +47,9 @@ msgstr "Alle Archivseiten"
 msgid "Appearance"
 msgstr "Darstellung"
 
+msgid "appearance"
+msgstr "Darstellung"
+
 msgid "Appearance Toggle"
 msgstr "Darstellung umschalten"
 
@@ -70,20 +83,26 @@ msgstr "Dunkel"
 msgid "Dark counterpart"
 msgstr "Dunkles Gegenstück"
 
+msgid "dark mode"
+msgstr "Dunkelmodus"
+
 msgid "Dark mode is not available on this page."
 msgstr "Der Dunkelmodus ist auf dieser Seite nicht verfügbar."
 
-msgid "Default Page template"
-msgstr "Standard-Template für Seiten"
-
-msgid "Default Single Post template"
-msgstr "Standard-Template für Einzelbeiträge"
+msgid "Darken background images"
+msgstr "Hintergrundbilder abdunkeln"
 
 msgid "Default behaviour"
 msgstr "Standardverhalten"
 
 msgid "Default message"
 msgstr "Standardnachricht"
+
+msgid "Default Page template"
+msgstr "Standard-Template für Seiten"
+
+msgid "Default Single Post template"
+msgstr "Standard-Template für Einzelbeiträge"
 
 msgid "Disable dark mode by context"
 msgstr "Dunkelmodus nach Kontext deaktivieren"
@@ -94,6 +113,9 @@ msgstr "Dunkelmodus für diesen Eintrag deaktivieren"
 msgid "Display"
 msgstr "Darstellung"
 
+msgid "Duotone filters"
+msgstr "Duoton-Filter"
+
 msgid "Example button"
 msgstr "Beispielbutton"
 
@@ -103,11 +125,20 @@ msgstr "Beispiellink"
 msgid "Hide the toggle"
 msgstr "Umschalter ausblenden"
 
+msgid "Images"
+msgstr "Bilder"
+
 msgid "Include Auto option"
 msgstr "Option „Automatisch“ anzeigen"
 
+msgid "Lays the dark page background over block background images so text on them stays readable. Use 0 to turn this off."
+msgstr "Legt den dunklen Seitenhintergrund über Hintergrundbilder von Blöcken, damit Text darauf lesbar bleibt. Mit 0 deaktivierst du das."
+
 msgid "Leave empty to use the predefined global message."
 msgstr "Leer lassen, um die vordefinierte globale Nachricht zu verwenden."
+
+msgid "Leave unchanged"
+msgstr "Unverändert lassen"
 
 msgid "Let visitors choose Light, Dark or Auto appearance."
 msgstr "Ermöglicht die Auswahl zwischen heller, dunkler oder automatischer Darstellung."
@@ -133,8 +164,11 @@ msgstr "Vorschau"
 msgid "Search results"
 msgstr "Suchergebnisse"
 
-msgid "Select templates whose singular pages should always remain in light mode."
-msgstr "Wähle Templates aus, deren Einzelseiten immer im hellen Modus bleiben sollen."
+msgid "Select templates whose pages should always remain in light mode."
+msgstr "Wähle Templates aus, deren Seiten immer im hellen Modus bleiben sollen."
+
+msgid "Settings"
+msgstr "Einstellungen"
 
 msgid "Show a disabled toggle and message"
 msgstr "Deaktivierten Umschalter und Nachricht anzeigen"
@@ -151,6 +185,9 @@ msgstr "Templates"
 msgid "The original theme colour is shown beside the colour that replaces it in dark mode."
 msgstr "Die ursprüngliche Theme-Farbe wird neben der Farbe angezeigt, die sie im Dunkelmodus ersetzt."
 
+msgid "theme"
+msgstr "Theme"
+
 msgid "These contexts are forced to light mode and use the unavailable-state display chosen above."
 msgstr "Diese Kontexte werden in den hellen Modus gezwungen und verwenden die oben gewählte Anzeige für nicht verfügbare Zustände."
 
@@ -163,8 +200,17 @@ msgstr "Diese Vorschau verwendet die oben aktuell ausgewählten dunklen Gegenst�
 msgid "Unavailable-state display"
 msgstr "Anzeige bei Nichtverfügbarkeit"
 
+msgid "Use dark colours exactly (images can look inverted)"
+msgstr "Dunkle Farben genau übernehmen (Bilder können invertiert wirken)"
+
+msgid "Use dark colours, keep shadows dark and highlights light"
+msgstr "Dunkle Farben verwenden, Schatten dunkel und Lichter hell lassen"
+
 msgid "Use global default"
 msgstr "Globale Standardeinstellung verwenden"
+
+msgid "Use suggestion"
+msgstr "Vorschlag verwenden"
 
 msgid "Used unless an individual post or page supplies its own text."
 msgstr "Wird verwendet, sofern ein einzelner Beitrag oder eine Seite keinen eigenen Text enthält."
@@ -180,12 +226,3 @@ msgstr "WooCommerce-Kasse"
 
 msgid "WordPress login pages"
 msgstr "WordPress-Anmeldeseiten"
-
-msgid "appearance"
-msgstr "Darstellung"
-
-msgid "dark mode"
-msgstr "Dunkelmodus"
-
-msgid "theme"
-msgstr "Theme"

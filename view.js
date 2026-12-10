@@ -75,6 +75,13 @@
 			}
 		});
 
+		// Keep every open tab in step when the visitor changes the setting elsewhere.
+		window.addEventListener('storage', function (event) {
+			if (event.key === STORAGE_KEY) {
+				applyPreference(getPreference(), false);
+			}
+		});
+
 		if (media) {
 			var onSystemChange = function () {
 				if (getPreference() === 'auto') {

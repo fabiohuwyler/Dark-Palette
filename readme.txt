@@ -2,9 +2,9 @@
 Contributors: fabiohuwyler
 Tags: dark mode, block themes, theme json, accessibility, color palette
 Requires at least: 6.7
-Tested up to: 6.9
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.3.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -63,7 +63,44 @@ Dark Palette can keep the WooCommerce checkout in light mode when WooCommerce is
 
 Dark Palette follows the WordPress installation language automatically. Version 1.1.0 includes English, German, French, Italian and Spanish translations for the WordPress admin, block editor and default frontend message.
 
+== Screenshots ==
+
+1. The same site in light and dark, with the Appearance Toggle in the header.
+2. The settings: every theme color with its dark counterpart, suggestions from the theme, and a live preview.
+
 == Changelog ==
+
+= 1.3.0 =
+* Themes can suggest their own dark colours in theme.json under settings.custom.darkPalette (keyed by palette slug, per style variation too). They become the defaults and the "Use suggestion" values; colours you saved stay as they are.
+* New filter dark_palette_default_colors to change the suggested dark colours.
+* The settings screen only lists colours the active theme uses, with the theme's own colour names. Twenty Twenty-Five accents no longer show as "Not found" with other themes. Saved colours of hidden slugs are kept, so switching themes loses nothing.
+* WordPress's default palette and gradients are skipped when the theme turns them off, and dark mode only redefines colours the theme uses.
+
+= 1.2.2 =
+* Duotone images follow the dark palette. By default shadows stay dark and highlights stay light, so drawings and photos do not turn into negatives; an exact (inverting) mode and an off switch are available under Appearance > Dark Palette > Images. Works for duotone presets, Styles-level duotone and custom duotone colours.
+* Block background images are darkened in dark mode with a veil of the dark page background (60% by default, adjustable) so text on them stays readable.
+
+= 1.2.1 =
+* Gradients now follow the dark palette. Palette colours inside block gradients (including ones faded to transparent) and theme.json preset gradients switch to their dark counterparts.
+* Colours that are close to, but not exactly, a palette colour are matched perceptually and shifted the same way as their nearest palette colour. Unrelated colours are left alone.
+* Older browsers keep the original gradient instead of losing it.
+* The settings screen now uses the block editor's colour picker, with the theme palette and your other dark counterparts as swatches plus a custom colour picker.
+
+= 1.2.0 =
+* Fix: colours in themes other than Twenty Twenty-Five no longer all default to #111111 in dark mode (which could make text invisible). Unconfigured colours now get a suggested counterpart that mirrors the original's lightness.
+* Fix: template exclusions now match the template WordPress actually uses, so Blog Home, archive, category and other non-singular templates can be excluded.
+* Fix: the frontend script no longer runs inside the block editor, where it could switch the editor canvas to a dark colour scheme.
+* Fix: per-entry settings now register for every post type, including ones registered later, and check permission for the specific post.
+* Fix: users with the edit_theme_options capability can now save the settings screen they can open.
+* Fix: short hex values such as #fff display correctly in the colour pickers.
+* Add a "Use suggestion" button beside each dark counterpart.
+* Add a Settings link on the Plugins screen.
+* Add the dark_palette_is_disabled filter.
+* Keep the appearance in sync across open tabs.
+* The post editor panel uses the current wp.editor API and hides itself where its settings cannot be saved.
+* Settings-screen CSS and JavaScript are now enqueued files; inline scripts use wp_print_inline_script_tag().
+* Uninstall now cleans up every site on multisite.
+* Fix malformed gettext catalogue headers.
 
 = 1.1.0 =
 * Add bundled English, German, French, Italian and Spanish support.

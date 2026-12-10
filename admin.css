@@ -1,0 +1,17 @@
+/* Dark Palette settings screen. */
+.dark-palette-live-preview{max-width:900px;padding:24px;border:1px solid #c3c4c7;border-radius:8px;background:#f0f0f1;box-sizing:border-box}
+.dark-palette-live-preview__card{--dp-base:#111;--dp-contrast:#f7f7f7;--dp-accent-1:#ffef71;--dp-accent-2:#5b345a;padding:clamp(24px,5vw,56px);border-radius:8px;background:var(--dp-base);color:var(--dp-contrast);font-size:16px;line-height:1.55}
+.dark-palette-live-preview__card h3{margin:.15em 0 .5em;color:inherit;font-size:clamp(26px,4vw,44px)}
+.dark-palette-live-preview__card p{max-width:620px}
+.dark-palette-live-preview__card a{color:var(--dp-accent-1)}
+.dark-palette-live-preview__card button{padding:10px 18px;border:0;border-radius:999px;background:var(--dp-accent-1);color:var(--dp-base);font:inherit;font-weight:600}
+.dark-palette-live-preview__eyebrow{margin:0;text-transform:uppercase;letter-spacing:.12em;font-size:12px;opacity:.75}
+.dark-palette-live-preview__accents{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.dark-palette-live-preview__accents span{display:block;width:34px;height:34px;border:1px solid color-mix(in srgb,currentColor 25%,transparent);border-radius:50%;background:var(--dp-preview-colour)}
+.dark-palette-use-suggestion{margin-left:6px !important;vertical-align:middle !important}
+/* Editor-style colour picker. */
+.dark-palette-color-control{display:inline-block;vertical-align:middle}
+.dark-palette-color-toggle.components-button{gap:8px;height:auto;min-height:36px;padding:4px 10px 4px 6px;border:1px solid #8c8f94;border-radius:4px;background:#fff;color:#1e1e1e}
+.dark-palette-color-toggle.components-button:hover{border-color:#2271b1;color:#1e1e1e}
+.dark-palette-color-toggle code{padding:0;background:none;font-size:12px}
+.dark-palette-color-popover{width:260px;padding:16px;box-sizing:border-box}
